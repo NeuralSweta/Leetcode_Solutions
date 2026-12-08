@@ -248,6 +248,7 @@
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1927-sum-game](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1927-sum-game) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
@@ -320,6 +321,7 @@
 | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Queue
 |  |
 | ------- |
@@ -372,6 +374,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
