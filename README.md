@@ -104,6 +104,7 @@
 | [0055-jump-game](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0455-assign-cookies) |
@@ -264,6 +265,7 @@
 | [0125-valid-palindrome](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0301-remove-invalid-parentheses](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0516-longest-palindromic-subsequence](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
@@ -411,6 +413,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0402-remove-k-digits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0735-asteroid-collision) |
@@ -548,6 +551,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
