@@ -1,39 +1,26 @@
 class Solution {
 public:
-    vector<int> NSE(vector<int>& nums) {
-        int n=nums.size();
-        vector<int>nge(n);
-        stack<int>st;
-        for(int i=n-1;i>=0;i--){
-           while(!st.empty() && nums[st.top()]>=nums[i]){
-            st.pop();
-           }
-            nge[i]=st.empty() ? n:st.top();
-           st.push(i);
-        }
-        return nge;
-    }
-     vector<int> PSE(vector<int>& nums) {
-        int n=nums.size();
-        vector<int>psee(n);
-        stack<int>st;
-        for(int i=0;i<n;i++){
-           while(!st.empty() && nums[st.top()]>=nums[i]){
-            st.pop();
-           }
-            psee[i]=st.empty() ? -1:st.top();
-           st.push(i);
-        }
-        return psee;
-    }
-
     int largestRectangleArea(vector<int>& heights) {
-        vector<int>nse= NSE(heights);
-        vector<int>pse= PSE(heights);
-        int maxi=0;
+        stack<int>st;
+        int maxArea=0;
+        int nse=0, pse=0;
         for(int i=0;i<heights.size();i++){
-            maxi=max(maxi,heights[i]*(nse[i]-pse[i]-1));
+            while(!st.empty() && heights[st.top()]>heights[i]){
+                int ele= st.top();
+                st.pop();
+                 nse=i;
+                 pse= st.empty()?-1: st.top();
+                 maxArea= max(maxArea, (heights[ele]*(nse-pse-1)));
+            }
+            st.push(i);
         }
-        return maxi;
+        while(!st.empty()){
+            nse=heights.size();
+            int ele= st.top();
+            st.pop();
+            pse=st.empty()?-1:st.top();
+            maxArea= max(maxArea,(nse-pse-1)*heights[ele]);
+        }
+        return maxArea;
     }
 };
