@@ -305,6 +305,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0740-delete-and-earn](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0740-delete-and-earn) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -548,6 +549,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0173-binary-search-tree-iterator) |
 ## Iterator
 |  |
@@ -568,4 +570,12 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
