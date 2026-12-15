@@ -15,6 +15,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0090-subsets-ii) |
 | [0190-reverse-bits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0190-reverse-bits) |
@@ -138,6 +139,7 @@
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0069-sqrtx) |
