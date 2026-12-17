@@ -58,6 +58,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0300-longest-increasing-subsequence](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
@@ -146,6 +147,7 @@
 | [0062-unique-paths](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [0367-valid-perfect-square](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
 | [0441-arranging-coins](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0441-arranging-coins) |
@@ -289,6 +291,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Backtracking
 |  |
@@ -582,4 +585,20 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
