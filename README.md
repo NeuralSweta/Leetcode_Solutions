@@ -434,6 +434,7 @@
 | [0503-next-greater-element-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -563,6 +564,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0901-online-stock-span](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0901-online-stock-span) |
 ## Iterator
 |  |
 | ------- |
@@ -575,6 +577,7 @@
 | [0085-maximal-rectangle](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -611,4 +614,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0239-sliding-window-maximum) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
