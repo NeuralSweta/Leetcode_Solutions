@@ -10,7 +10,7 @@ public:
                 last=dq.front()+1;
                 dq.pop_front();
             }
-            if(dq.size()==k)ans+=(dq.front()-last+1);
+            if(dq.size()==k)ans+=(dq.front()-last+1); // cnt= r-l+1
          }
          return ans;
     }
