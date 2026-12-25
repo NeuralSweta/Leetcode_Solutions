@@ -102,6 +102,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1833-maximum-ice-cream-bars](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2104-sum-of-subarray-ranges](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2256-minimum-average-difference](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
 | [2643-row-with-maximum-ones](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2643-row-with-maximum-ones) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -563,6 +564,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 ## DP on Trees
 |  |
 | ------- |
