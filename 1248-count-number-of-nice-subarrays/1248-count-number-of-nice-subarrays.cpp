@@ -4,7 +4,7 @@ public:
      int n=nums.size();
         int l=0, r=0,sum=0, cnt=0;
         while(r<n){
-            sum+=(nums[r]%2);
+            sum+=(nums[r]%2); // no. of odd elements in curr window
             while(sum>k){
                 sum-= (nums[l]%2);
                 l++;
