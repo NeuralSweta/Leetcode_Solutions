@@ -166,6 +166,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1927-sum-game](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1927-sum-game) |
+| [2485-find-the-pivot-integer](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2485-find-the-pivot-integer) |
 | [3524-find-x-value-of-array-i](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Binary Search
@@ -354,6 +355,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
+| [2485-find-the-pivot-integer](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/2485-find-the-pivot-integer) |
 ## Recursion
 |  |
 | ------- |
