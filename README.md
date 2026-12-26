@@ -649,4 +649,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [0511-game-play-analysis-i](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0511-game-play-analysis-i) |
 <!---LeetCode Topics End-->
