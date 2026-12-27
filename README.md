@@ -12,6 +12,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0190-reverse-bits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0190-reverse-bits) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -294,6 +295,7 @@
 | [0187-repeated-dna-sequences](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0301-remove-invalid-parentheses](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0516-longest-palindromic-subsequence](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0583-delete-operation-for-two-strings) |
@@ -334,6 +336,7 @@
 | [0076-minimum-window-substring](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0076-minimum-window-substring) |
 | [0146-lru-cache](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0740-delete-and-earn](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0740-delete-and-earn) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -569,6 +572,7 @@
 | [0076-minimum-window-substring](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0239-sliding-window-maximum](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0239-sliding-window-maximum) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0413-arithmetic-slices](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0413-arithmetic-slices) |
 | [0992-subarrays-with-k-different-integers](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/NeuralSweta/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
