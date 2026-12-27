@@ -1,22 +1,15 @@
 class Solution {
 public:
-    int helper(string &s, int start, int end,int k){
-        if(end-start<k)return 0;
-        int freq[26]={0};
-        for(int i=start;i<end;i++) freq[s[i]-'a']++;
-        for(int i=start;i<end;i++){
-            if(freq[s[i]-'a']<k){
-                char ch=s[i];
-                int left=helper(s,start,i,k);
-                int j=i+1;
-                while(j<end && s[j]==ch)j++;
-                int right=helper(s,j,end,k);
-              return max(left,right);
+    int longestSubstring(string s, int k) {
+        unordered_map<char,int> freq;
+         for(auto x : s)freq[x]++;
+        for(int i = 0; i < s.size(); i++){
+            if(freq[s[i]] < k){
+            int left = longestSubstring(s.substr(0,i),k);
+            int right = longestSubstring(s.substr(i+1),k);
+            return max(left,right);  
             }
         }
-        return end-start;
-    }
-    int longestSubstring(string s, int k) {
-        return helper(s,0,s.size(),k);
+        return s.size();
     }
 };
